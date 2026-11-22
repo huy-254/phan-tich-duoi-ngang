@@ -1,0 +1,23 @@
+Tong khoi luong duoi ngang:     12.762 kg
+Do vong UZ trung binh tai bung dam truoc / dam sau (mm)
+  y =   -1.200 m   UZ dam truoc =     0.2739 mm   UZ dam sau =     0.2386 mm
+  y =   -0.600 m   UZ dam truoc =     1.4703 mm   UZ dam sau =     1.3950 mm
+  y =    0.000 m   UZ dam truoc =     2.2387 mm   UZ dam sau =     2.1451 mm
+  y =    0.300 m   UZ dam truoc =     2.0063 mm   UZ dam sau =     1.9214 mm
+  y =    0.600 m   UZ dam truoc =     1.4703 mm   UZ dam sau =     1.3950 mm
+  y =    0.900 m   UZ dam truoc =     0.8279 mm   UZ dam sau =     0.7649 mm
+  y =    1.200 m   UZ dam truoc =     0.2739 mm   UZ dam sau =     0.2386 mm
+  y =    1.392 m   UZ dam truoc =     0.0465 mm   UZ dam sau =     0.0373 mm
+Tan so rieng (Hz)
+  Mode   1.   f =    54.6077 Hz
+  Mode   2.   f =   141.0783 Hz
+  Mode   3.   f =   168.9887 Hz
+  Mode   4.   f =   238.3819 Hz
+  Mode   5.   f =   256.8707 Hz
+  Mode   6.   f =   258.8258 Hz
+  Mode   7.   f =   355.4600 Hz
+  Mode   8.   f =   373.7366 Hz
+  Mode   9.   f =   375.7006 Hz
+  Mode  10.   f =   378.3777 Hz
+  Mode  11.   f =   419.5825 Hz
+  Mode  12.   f =   421.3935 Hz
