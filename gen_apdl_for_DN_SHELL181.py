@@ -3,16 +3,16 @@
 Sinh file APDL (ANSYS 2023) mo hinh shell nhieu lop cho toan bo duoi ngang DN,
 dung truc tiep du lieu va xep lop trong main_DN.m / cross_section_analysis_DN.m.
 Duoi ngang ngam chat tai hai dau y = +-FIX_Y (cum duoi chu U, twin boom).
-Chay:  py -3 gen_apdl_for_DN.py   -> tao APDL_for_DN_v1.inp
+Chay:  py -3 gen_apdl_for_DN_SHELL181.py   -> tao APDL_for_DN_SHELL181.inp
 """
 import os
 import numpy as np
 
 # ---------------------------------------------------------------- tham so
-OUT        = 'APDL_for_DN_v1.inp'
+OUT        = 'APDL_for_DN_SHELL181.inp'
 # File APDL duoc ghi vao tung thu muc duoi day ('.' = thu muc dang lam viec)
 OUT_DIRS   = ['.', r'E:\luan an\ve lai UAV - ANSYS\APDL duoi ngang']
-RES        = 'DN_results'      # file ket qua APDL ghi ra (DN_results.txt)
+RES        = 'DN_results_SHELL181'   # file ket qua APDL ghi ra (DN_results_SHELL181.txt)
 DY_MAX     = 0.02         # buoc luoi doc sai lon nhat (m)
 N_LE, N_MID, N_AFT = 12, 16, 10   # so phan tu: mep truoc->dai gia cuong truoc, giua 2 dam, dam sau->mep sau
 N_FOAM     = 4             # so phan tu trong vung foam cua bung dam (them 4 phan tu: 2 vung vo + 2 vung mu)
@@ -471,7 +471,7 @@ def plot_section(yt):
         ax2.add_patch(Rectangle((x0, z0), x1-x0, z1-z0, fc='none', ec='#0b0b0b', lw=0.8, ls='--'))
 
     fig.tight_layout()
-    fname = f'DN_section_y{round(yj*1000):04d}.png'
+    fname = f'DN_SHELL181_section_y{round(yj*1000):04d}.png'
     fig.savefig(fname, dpi=300)
     plt.close(fig)
     return fname

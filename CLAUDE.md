@@ -10,8 +10,8 @@ Chi tiết đầy đủ nằm trong `README.md` (luồng tính, bảng biến, t
 
 ## Quy trình chuẩn
 1. `main_DN` (MATLAB) → `equivalent_beam_DN.txt`, tần số riêng, dạng dao động, độ võng tĩnh.
-2. `py -3 gen_apdl_DN.py` → `DN_shell.inp`; chạy trong MAPDL (tĩnh + modal 12 mode) → `DN_results.txt`, `DN_mode_nodes.txt`.
-3. So sánh dạng dao động bằng MAC: `compare_MAC_DN.m`, `mac.m`, `beam_mode_at_stations.m`, `fit_section_motion.m`, `mode_shape_thunghiem.m`.
+2. `py -3 gen_apdl_for_DN_SHELL181.py` → `APDL_for_DN_SHELL181.inp` → `DN_results_SHELL181.txt`; `py -3 gen_apdl_for_DN_SOLSH190.py` → `APDL_for_DN_SOLSH190.inp` → `DN_results_SOLSH190.txt` (tĩnh + modal 12 mode). **FEM tham chiếu: SOLSH190.** Tên file đầu ra ghi rõ mô hình (`SHELL181` / `SOLSH190`), không dùng v1/v2.
+3. So sánh MATLAB ↔ SOLSH190 (tần số, MAC, độ võng, bền): `bao_cao_so_sanh/` (`xuat_ket_qua_MATLAB.m` → `so_sanh.py`, `so_sanh_ben.py`, `tao_bao_cao.py`). `compare_MAC_DN.m` (+ `mac.m`, `fit_section_motion.m`, `beam_mode_at_stations.m`) mới là khung, chưa dùng.
 
 ## Quy ước cứng
 - Đơn vị MATLAB: SI (m, N, kg). File `.dat` của airfoil: mm, dây cung 550 mm, cột `[x 0 z]`.

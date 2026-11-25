@@ -245,7 +245,7 @@ table(['Hạng mục', 'Giá trị'], [
     ['Lỗi / cảnh báo ANSYS', '0 lỗi; 33 600 / 72 988 phần tử có tỷ lệ cạnh > 20 (lớp woven 0.5 mm dài 15–20 mm, đúng loại phần tử SOLSH190 được thiết kế)'],
     ['Khối lượng ANSYS', '12.202 kg, trùng giá trị Python tính trước khi ghi input'],
 ], [4.6, 12.0], 'Quy mô mô hình APDL-SOLSH190', size=9.5, align_num=False)
-fig(os.path.join(PROJ, 'DN_v2_section_y0600.png'), 15.0, 'SOLSH190 – mặt cắt tại y = 0.6 m: toàn mặt cắt, hai dầm, mép trước và mép sau')
+fig(os.path.join(PROJ, 'DN_SOLSH190_section_y0600.png'), 15.0, 'SOLSH190 – mặt cắt tại y = 0.6 m: toàn mặt cắt, hai dầm, mép trước và mép sau')
 H('1.4. Cách so sánh', 2)
 B('Mỗi mô hình được quy về ba đại lượng theo sải: độ võng tại thành dầm trước UZ_f, tại thành dầm sau UZ_r và chuyển vị theo dây cung UX. '
   'MATLAB: UZ_f = w + φ·(x_E − 0.1618)·c, UZ_r = w + φ·(x_E − 0.6909)·c, UX = u. SOLSH190: trung bình chuyển vị của mọi nút thành dầm (cả foam) tại mỗi trạm.')

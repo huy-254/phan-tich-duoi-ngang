@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """
-gen_apdl_for_DN_v2.py - Sinh file APDL mo hinh KHOI nhieu lop cho duoi ngang DN.
+gen_apdl_for_DN_SOLSH190.py - Sinh file APDL mo hinh KHOI nhieu lop cho duoi ngang DN.
 
-Khac voi v1 (gen_apdl_for_DN.py dung shell dat o mat ngoai), o day moi lop vat lieu
+Khac voi mo hinh SHELL181 (gen_apdl_for_DN_SHELL181.py dung shell dat o mat ngoai), o day moi lop vat lieu
 co chieu day that trong hinh hoc:
   B1. Chia diem tren mat ngoai (OML) cua mat cat, mep truoc chia day (cosine).
   B2. Tai moi diem, offset vao trong theo chieu day cac "tang" xep lop:
@@ -22,7 +22,7 @@ Phan tu:
            ANSYS tu co gian chieu day cac lop theo chieu day hinh hoc that cua phan tu.
   SOLID185 : foam loi bung dam, foam lap mep sau.
 
-Chay:  py -3 gen_apdl_for_DN_v2.py   -> tao APDL_for_DN_v2.inp
+Chay:  py -3 gen_apdl_for_DN_SOLSH190.py   -> tao APDL_for_DN_SOLSH190.inp
 """
 import os
 import numpy as np
@@ -70,7 +70,7 @@ T_UD = 0.3/rhof/vf                      # chieu day 1 lop UD (m)
 E_F, NU_F, RHO_F = 70e6, 0.3, 60.0      # PVC_Foam.m
 
 # =====================================================================
-# 2. XEP LOP (giong cross_section_analysis_DN.m va v1)
+# 2. XEP LOP (giong cross_section_analysis_DN.m va mo hinh SHELL181)
 #    Moi lop la bo (vat lieu, chieu day, goc). Woven = 2 lop UD +-45.
 # =====================================================================
 def W(n=1): return [('UD', T_UD, 45.0), ('UD', T_UD, -45.0)]*n
@@ -203,7 +203,7 @@ def region_of(xi):
     if r2a < xi < r2b: return 'skin_reinf', 2
     return 'skin', 0
 
-# Duong bao kin quanh mat cat (nhu v1): i = 0..NC-1
+# Duong bao kin quanh mat cat (nhu mo hinh SHELL181): i = 0..NC-1
 #   i = 0..M-1 : mat tren, tu mep sau (xi=1) ve mep truoc
 #   i = M      : mep truoc (xi = 0)
 #   i = M+1..  : mat duoi, tu mep truoc ve mep sau
@@ -627,7 +627,7 @@ def plot_section(yt):
     Dau vao:
       yt : vi tri y can ve (m)
     Dau ra:
-      ten file PNG da ghi (DN_v2_section_y<mm>.png), gom 5 khung: toan mat cat, dam truoc,
+      ten file PNG da ghi (DN_SOLSH190_section_y<mm>.png), gom 5 khung: toan mat cat, dam truoc,
       dam sau, mep truoc, mep sau. Lay phan tu phia +y cua tram (tram cuoi: phia -y).
     """
     import matplotlib
@@ -678,7 +678,7 @@ def plot_section(yt):
     axes[0].legend(handles=[Patch(fc=TYPE_COLOR[t], label=f'TYPE {t}: {TYPE_NAME[t]}') for t in used],
                    loc='upper center', bbox_to_anchor=(0.5, -0.25), ncol=3, fontsize=8, frameon=False)
     fig.tight_layout()
-    fname = f'DN_v2_section_y{round(yj*1000):04d}.png'
+    fname = f'DN_SOLSH190_section_y{round(yj*1000):04d}.png'
     fig.savefig(fname, dpi=200)
     plt.close(fig)
     return fname
@@ -712,7 +712,7 @@ MATID = {'UD': 1, 'F': 2}
 L = []
 w = L.append
 w('! =====================================================================')
-w('! Mo hinh KHOI nhieu lop toan bo duoi ngang DN - sinh tu gen_apdl_for_DN_v2.py')
+w('! Mo hinh KHOI nhieu lop toan bo duoi ngang DN - sinh tu gen_apdl_for_DN_SOLSH190.py')
 w('! NACA 0015, day cung 550 mm, sai -1.5..1.5 m, ngam chat tai hai dau y = +-1.5 m')
 w('! Don vi SI (m, kg, N, Pa).  x: huong ve phia truoc, y: doc sai, z: len')
 w('! Vo = 3 tang (woven ngoai / loi / woven trong), mu dam = tang A + B, offset thang dung o vung dam')
@@ -722,7 +722,7 @@ w('! Huong 0 do cua lop vo / bung dam: doc sai (LOCAL 11); rib: truc x tong the'
 w('! =====================================================================')
 w('FINISH')
 w('/CLEAR,NOSTART')
-w('/TITLE,DN horizontal tail - layered solid model (v2)')
+w('/TITLE,DN horizontal tail - layered solid model (SOLSH190)')
 w('/PREP7')
 w('/NERR,200,10000')
 for t in TYPE_NAME:

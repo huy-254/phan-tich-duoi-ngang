@@ -1,5 +1,5 @@
 ! =====================================================================
-! Mo hinh KHOI nhieu lop toan bo duoi ngang DN - sinh tu gen_apdl_for_DN_v2.py
+! Mo hinh KHOI nhieu lop toan bo duoi ngang DN - sinh tu gen_apdl_for_DN_SOLSH190.py
 ! NACA 0015, day cung 550 mm, sai -1.5..1.5 m, ngam chat tai hai dau y = +-1.5 m
 ! Don vi SI (m, kg, N, Pa).  x: huong ve phia truoc, y: doc sai, z: len
 ! Vo = 3 tang (woven ngoai / loi / woven trong), mu dam = tang A + B, offset thang dung o vung dam
@@ -9,7 +9,7 @@
 ! =====================================================================
 FINISH
 /CLEAR,NOSTART
-/TITLE,DN horizontal tail - layered solid model (v2)
+/TITLE,DN horizontal tail - layered solid model (SOLSH190)
 /PREP7
 /NERR,200,10000
 ET,1,SOLSH190
