@@ -30,10 +30,10 @@ import numpy as np
 # =====================================================================
 # 1. THAM SO
 # =====================================================================
-OUT  = 'APDL_for_DN_v2.inp'
+OUT  = 'APDL_for_DN_SOLSH190.inp'
 # File APDL duoc ghi vao tung thu muc duoi day ('.' = thu muc dang lam viec)
-OUT_DIRS = ['.', r'E:\luan an\ve lai UAV - ANSYS\APDL duoi ngang v2']
-RES  = 'DN_results_v2'     # file ket qua APDL ghi ra (DN_results_v2.txt)
+OUT_DIRS = ['.', r'E:\luan an\ve lai UAV - ANSYS\APDL duoi ngang SOLSH190']
+RES  = 'DN_results_SOLSH190'     # file ket qua APDL ghi ra (DN_results_SOLSH190.txt)
 dy   = 0.02                # buoc luoi doc sai lon nhat (m)
 N_LE, N_MID, N_AFT = 12, 16, 10   # so phan tu: mep truoc->dai gia cuong truoc, giua 2 dam, dam sau->mep sau
 N_FOAM_X = 3               # so phan tu foam theo be rong bung dam

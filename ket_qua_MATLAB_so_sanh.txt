@@ -1,0 +1,24 @@
+Ket qua mo hinh dam MATLAB (main_DN + coupled_beam, Bernoulli), 25-Nov-2026 00:41:07
+Tong khoi luong: 12.384 kg
+  vo            7.690 kg
+  mu_dam        1.656 kg
+  side_cap      0.458 kg
+  thanh_dam     2.307 kg
+  rib           0.274 kg
+Tan so rieng (Hz)
+  Mode  1  f =   53.5976 Hz  uon dung    [uon dung 100%, xoan   0%, uon ngang   0%]
+  Mode  2  f =  146.5174 Hz  uon dung    [uon dung  99%, xoan   1%, uon ngang   0%]
+  Mode  3  f =  202.0640 Hz  xoan        [uon dung  16%, xoan  84%, uon ngang   0%]
+  Mode  4  f =  284.5062 Hz  uon dung    [uon dung  96%, xoan   4%, uon ngang   0%]
+  Mode  5  f =  286.7957 Hz  uon ngang   [uon dung   0%, xoan   0%, uon ngang 100%]
+  Mode  6  f =  403.2545 Hz  xoan        [uon dung  21%, xoan  79%, uon ngang   0%]
+  Mode  7  f =  464.5592 Hz  uon dung    [uon dung  82%, xoan  18%, uon ngang   0%]
+  Mode  8  f =  608.0387 Hz  xoan        [uon dung  26%, xoan  74%, uon ngang   0%]
+  Mode  9  f =  676.5707 Hz  uon dung    [uon dung  65%, xoan  35%, uon ngang   0%]
+  Mode 10  f =  789.9372 Hz  uon ngang   [uon dung   0%, xoan   0%, uon ngang 100%]
+Do vong w tai truc dan hoi, tai thiet ke (mm)
+  y =  0.00      2.3763
+  y =  0.30      2.1362
+  y =  0.60      1.5615
+  y =  0.90      0.8682
+  y =  1.20      0.2681

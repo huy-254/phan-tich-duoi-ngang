@@ -167165,7 +167165,7 @@ SOLVE
 FINISH
 /POST1
 SET,LAST
-*CFOPEN,DN_results_v2,txt
+*CFOPEN,DN_results_SOLSH190,txt
 *VWRITE,MTOT
 ('Tong khoi luong duoi ngang: ',F10.3,' kg')
 *VWRITE
@@ -168972,7 +168972,7 @@ SOLVE
 FINISH
 /POST1
 SET,LIST
-*CFOPEN,DN_results_v2,txt,,APPEND
+*CFOPEN,DN_results_SOLSH190,txt,,APPEND
 *VWRITE
 ('Tan so rieng (Hz)')
 *DO,II,1,12
