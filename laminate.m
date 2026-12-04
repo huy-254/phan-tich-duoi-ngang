@@ -27,8 +27,11 @@ for i=1:n
    % A_xy of composite laminate
    A_lam = A_lam+Q0*t_layer(i); % Gibson eq. 7.38
    % D_xy of composite laminate
-   zk = -sum(t_layer)+sum(t_layer(1:n-i+1))+z0+h0;
-   zk_1 = -sum(t_layer)+sum(t_layer(1:n-i))+z0+h0;
+   % Lop 1 o tren cung: lop i nam trong khoang [zk_1, zk], be day dung bang t_layer(i)
+   % (ban cu dung sum(t_layer(1:n-i+1)) nen lop i bi gan be day t_layer(n-i+1),
+   % sai khi xep lop khong doi xung ve be day)
+   zk = z0-sum(t_layer(1:i-1))+h0;
+   zk_1 = zk-t_layer(i);
    D_lam = D_lam+Q0*(zk^3-zk_1^3)/3; % Gibson eq. 7.40
 end
 

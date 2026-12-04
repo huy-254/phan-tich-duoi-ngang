@@ -43,8 +43,7 @@ kinds = 'UC'; th = [0 0]; t = [t_UD 0.01];
 for k = 1:9, a{k} = build(kinds,k); end
 [~, D3] = laminate3D(a{:}, th, t, 0);
 [~, D2] = laminate(a{1}, a{2}, th, t, a{4}, a{7}, 0);
-fprintf('4. Khong doi xung: D11 laminate.m = %.5g (12544), laminate3D = %.5g (994.65)\n', D2(1,1), D3(1,1));
-fprintf('   -> laminate.m gan sai chieu day lop khi t(i) ~= t(n-i+1)\n');
+fprintf('4. Khong doi xung: D11 laminate.m = %.5g, laminate3D = %.5g (994.65, hai gia tri phai trung nhau)\n', D2(1,1), D3(1,1));
 
 %% 5. Woven [0/90] tuong duong
 fprintf('5. Woven 3D: Ex = %.4g (7.944e10), Ez = %.4g (1.124e10), Gxz = %.4g (3.766e9), nuxz = %.4f (0.436)\n', ...
